@@ -56,7 +56,6 @@ body::after{
     pointer-events: none;
 }
 
-
 #particles-js{
     position: fixed;
     top: 0;
@@ -703,16 +702,6 @@ details summary {
     border: none;
     background: none;
 }
-
-/* body.dark-mode::before{
-    background: #d1d1d1;
-    background: radial-gradient(circle at bottom center,
-    rgb(190, 189, 189) 0%, 
-    rgb(69, 68, 69) 25%, 
-    rgb(52, 51, 53) 39%, 
-    rgba(38, 38, 41, 1) 64%, 
-    rgb(19, 18, 21) 100%);
-} */
 
 body.dark-mode::after{
     opacity: 1;
