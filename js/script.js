@@ -188,7 +188,6 @@ function main(){
     const userTheme = checkLocalStorage('userTheme');
     if(userTheme && userTheme == 'dark')
         darkMode();
-
 }
 
 main();
