@@ -136,6 +136,7 @@ async function projectGen(){
                 const newImage = document.createElement("img");
                 newImage.setAttribute("src", image.src);
                 newImage.setAttribute("alt", image.alt);
+                newImage.setAttribute("loading", 'lazy');
                 openProjectCardImages.appendChild(newImage);
             }
         });
