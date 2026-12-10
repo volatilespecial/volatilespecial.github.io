@@ -55,108 +55,124 @@ function projectClose(className){
 const projectsLoad = 8;
 let currentProjectCount = 0;
 let totalProjectsCount = 0;
+let cachedProjects = null;
+let isGenerating = false;
 
 async function projectGen(){
-    const response = await fetch("/js/projects.json");
-    const data = await response.json();
-    
-    const wrapper = document.querySelector(".projects-wrapper");
-    const body = document.body;
+    if(isGenerating) return;
+    if(cachedProjects && currentProjectCount >= totalProjectsCount) return;
 
-    totalProjectsCount = data.projects.length;
-    const projectStartIndex = currentProjectCount;
+    isGenerating = true;
 
-    for(let index = projectStartIndex; index < projectStartIndex + projectsLoad && index < totalProjectsCount; index++, currentProjectCount++){
-        let project = data.projects[index];
+    try{
+        if(!cachedProjects){
+            const response = await fetch("/js/projects.json");
+            const data = await response.json();
+            cachedProjects = data.projects;
+            totalProjectsCount = cachedProjects.length;
 
-        const card = document.createElement("div");
-        card.classList.add("project");
-        card.classList.add("box-shadow-dark-mode");
-        card.setAttribute("onclick", `projectReveal('project-${index}')`);
+        }
+        const wrapper = document.querySelector(".projects-wrapper");
+        const body = document.body;
+        const projectStartIndex = currentProjectCount;
+        const endIndex = Math.min(projectStartIndex + projectsLoad, totalProjectsCount);
 
-        const cardTitle = document.createElement("h2");
-        cardTitle.classList.add("project-title");
-        cardTitle.innerText = project.project_title;
+        for(let index = projectStartIndex; index < endIndex; index++){
+            const project = cachedProjects[index];
 
-        const cardDesc = document.createElement("p");
-        cardDesc.classList.add("project-short-desc");
-        cardDesc.innerHTML = project.project_short_desc;
+            const card = document.createElement("div");
+            card.classList.add("project", "box-shadow-dark-mode");
+            card.setAttribute("onclick", `projectReveal('project-${index}')`);
 
-        const images = project.images;
+            const cardTitle = document.createElement("h2");
+            cardTitle.classList.add("project-title");
+            cardTitle.innerText = project.project_title;
 
-        const cardThumbnail = document.createElement("img");
-        cardThumbnail.setAttribute("src", images[0].src);
-        cardThumbnail.setAttribute("alt", images[0].alt);
+            const cardDesc = document.createElement("p");
+            cardDesc.classList.add("project-short-desc");
+            cardDesc.innerHTML = project.project_short_desc;
 
-        const cardSeeMore = document.createElement("p");
-        cardSeeMore.classList.add("project-seemore");
-        cardSeeMore.innerText = "Voir plus"
+            const images = project.images;
 
-        card.appendChild(cardTitle);
-        card.appendChild(cardDesc);
-        card.appendChild(cardThumbnail);
-        card.appendChild(cardSeeMore);
+            const cardThumbnail = document.createElement("img");
+            cardThumbnail.setAttribute("src", images[0].src);
+            cardThumbnail.setAttribute("alt", images[0].alt);
 
-        wrapper.appendChild(card);
+            const cardSeeMore = document.createElement("p");
+            cardSeeMore.classList.add("project-seemore");
+            cardSeeMore.innerText = "Voir plus"
 
-        const openProjectCard = document.createElement("div");
-        openProjectCard.classList.add('project-card');
-        openProjectCard.classList.add(`project-${index}`);
+            card.appendChild(cardTitle);
+            card.appendChild(cardDesc);
+            card.appendChild(cardThumbnail);
+            card.appendChild(cardSeeMore);
 
-        const openProjectCardCloseButton = document.createElement("span");
-        openProjectCardCloseButton.classList.add("project-close");
-        openProjectCardCloseButton.setAttribute("onclick", `projectClose('project-${index}')`);
-        openProjectCardCloseButton.innerHTML = "&times;";
-        openProjectCard.appendChild(openProjectCardCloseButton);
+            wrapper.appendChild(card);
 
-        const openProjectCardTexts = document.createElement("div");
-        openProjectCardTexts.classList.add("project-texts");
+            const openProjectCard = document.createElement("div");
+            openProjectCard.classList.add('project-card', `project-${index}`);
 
-        const openProjectCardTitle = document.createElement("h2");
-        openProjectCardTitle.classList.add("project-card-title");
-        openProjectCardTitle.innerText = project.project_card_title;
-        openProjectCardTexts.appendChild(openProjectCardTitle);
+            const openProjectCardCloseButton = document.createElement("span");
+            openProjectCardCloseButton.classList.add("project-close");
+            openProjectCardCloseButton.setAttribute("onclick", `projectClose('project-${index}')`);
+            openProjectCardCloseButton.innerHTML = "&times;";
+            openProjectCard.appendChild(openProjectCardCloseButton);
 
-        const openProjectCardDesc = document.createElement("p");
-        openProjectCardDesc.classList.add("project-desc");
-        openProjectCardDesc.innerHTML = project.project_desc;
-        openProjectCardTexts.appendChild(openProjectCardDesc);
+            const openProjectCardTexts = document.createElement("div");
+            openProjectCardTexts.classList.add("project-texts");
 
-        const openProjectCardLinks = document.createElement("p");
-        const numberLinks = project.links.length;
-        let linkString = ""
-        project.links.forEach((link, indexY) => {
-            linkString += `<a href='${link.href}' target='_blank'>${link.name}</a>`
-            if(numberLinks - indexY != 1){
-                linkString += ' - ';
-            }
-        });
-        openProjectCardLinks.innerHTML = linkString;  
-        openProjectCardTexts.appendChild(openProjectCardLinks);
+            const openProjectCardTitle = document.createElement("h2");
+            openProjectCardTitle.classList.add("project-card-title");
+            openProjectCardTitle.innerText = project.project_card_title;
+            openProjectCardTexts.appendChild(openProjectCardTitle);
 
-        openProjectCard.appendChild(openProjectCardTexts);
+            const openProjectCardDesc = document.createElement("p");
+            openProjectCardDesc.classList.add("project-desc");
+            openProjectCardDesc.innerHTML = project.project_desc;
+            openProjectCardTexts.appendChild(openProjectCardDesc);
 
-        const openProjectCardImages = document.createElement("div");
+            const openProjectCardLinks = document.createElement("p");
+            const numberLinks = project.links.length;
+            let linkString = ""
+            project.links.forEach((link, indexY) => {
+                linkString += `<a href='${link.href}' target='_blank'>${link.name}</a>`
+                if(numberLinks - indexY != 1){
+                    linkString += ' - ';
+                }
+            });
+            openProjectCardLinks.innerHTML = linkString;  
+            openProjectCardTexts.appendChild(openProjectCardLinks);
 
-        openProjectCardImages.classList.add("project-images");
-        images.forEach((image, index) => {
-            if(index != 0){
-                const newImage = document.createElement("img");
-                newImage.setAttribute("src", image.src);
-                newImage.setAttribute("alt", image.alt);
-                newImage.setAttribute("loading", 'lazy');
-                openProjectCardImages.appendChild(newImage);
-            }
-        });
-        openProjectCard.appendChild(openProjectCardImages);
+            openProjectCard.appendChild(openProjectCardTexts);
 
-        body.appendChild(openProjectCard);
-    };
+            const openProjectCardImages = document.createElement("div");
+
+            openProjectCardImages.classList.add("project-images");
+            images.forEach((image, index) => {
+                if(index != 0){
+                    const newImage = document.createElement("img");
+                    newImage.setAttribute("src", image.src);
+                    newImage.setAttribute("alt", image.alt);
+                    newImage.setAttribute("loading", 'lazy');
+                    openProjectCardImages.appendChild(newImage);
+                }
+            });
+            openProjectCard.appendChild(openProjectCardImages);
+
+            body.appendChild(openProjectCard);
+        }
+
+        currentProjectCount = endIndex;
+    } finally {
+        isGenerating = false;
+    }
 }
 
 window.addEventListener('scroll', () => {
+    if(isGenerating || currentProjectCount >= totalProjectsCount) return;
+
     const {scrollTop, scrollHeight, clientHeight} = document.documentElement;
-    if(scrollTop + clientHeight >= scrollHeight - 50 && currentProjectCount < totalProjectsCount){
+    if(scrollTop + clientHeight >= scrollHeight - 50){
         projectGen();
     }
 });
