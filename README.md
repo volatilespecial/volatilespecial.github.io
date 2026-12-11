@@ -11,6 +11,7 @@ This is one of the few projects that will remain in constant progress. Expect on
 ## Purpose
 
 Built with plain HTML, CSS, and vanilla JavaScript, this site showcases my front-end web development skills without heavy frameworks—starting from the fundamentals and scaling cleanly.
+Not only that, it also demonstrates my ability to use GitHub properly, with branches for different functionalities and clear commit messages.
 
 ## Key Features
 
