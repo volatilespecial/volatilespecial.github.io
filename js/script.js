@@ -195,9 +195,36 @@ function darkMode() {
     changeThemeIcon(nextIsDark);
 }
 
+function checkLanguage() {
+    const savedLanguage = localStorage.getItem('preferredLanguage');
+    const file = location.pathname.split('/').pop() || 'index.html';
+    const inEnglishFolder = location.pathname.includes('/en/');
+    
+    if(savedLanguage){
+        if(savedLanguage === 'fr' && inEnglishFolder){
+            location.replace(`../${file}`);
+            return;
+        } else if(savedLanguage === 'en' && !inEnglishFolder) {
+            location.replace(`en/${file}`);
+            return;
+        }
+    }
+
+    const isFrench = navigator.language.toLowerCase().startsWith('fr');
+
+    if(!isFrench && !inEnglishFolder && !savedLanguage){
+        location.replace(`/en/${file}`);
+    }
+}
+
+function switchLanguage(lang) {
+    localStorage.setItem('preferredLanguage', lang);
+}
+
 function main(){
     const isDark = document.documentElement.classList.contains('dark-mode');
     changeThemeIcon(isDark);
+    checkLanguage();
 }
 
 main();
