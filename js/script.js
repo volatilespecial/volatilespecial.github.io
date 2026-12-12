@@ -63,10 +63,15 @@ async function projectGen(){
     if(cachedProjects && currentProjectCount >= totalProjectsCount) return;
 
     isGenerating = true;
+    const inEnglishFolder = location.pathname.includes('/en/');
 
     try{
         if(!cachedProjects){
-            const response = await fetch("/js/projects.json");
+            let response;
+            if(inEnglishFolder)
+                response = await fetch("/js/projects_en.json");
+            else
+                response = await fetch("/js/projects.json");
             const data = await response.json();
             cachedProjects = data.projects;
             totalProjectsCount = cachedProjects.length;
@@ -100,7 +105,10 @@ async function projectGen(){
 
             const cardSeeMore = document.createElement("p");
             cardSeeMore.classList.add("project-seemore");
-            cardSeeMore.innerText = "Voir plus"
+            if(inEnglishFolder)
+                cardSeeMore.innerText = "See more"
+            else
+                cardSeeMore.innerText = "Voir plus"
 
             card.appendChild(cardTitle);
             card.appendChild(cardDesc);
