@@ -720,7 +720,7 @@ details summary {
 }
 
 
-@media (max-width: 768px) {
+@media (max-width: 808px) {
     .engine-section{
         flex-direction: column;
     }
