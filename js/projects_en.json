@@ -1,0 +1,444 @@
+{
+    "projects":[
+        {
+            "project_title": "Choco",
+            "project_short_desc": "3D animation as a tribute to my late dog, Choco - <i>2026</i>",
+            "project_card_title": "Choco",
+            "project_desc": "A 3D animation in OpenGL with the GL4D library. It's a tribute to my late dog, Choco, and has won the <b>first place</b> at the <i>API8 X</i> coding contest, at the <i>Paris 8 University, France</i>",
+            "links": [
+                {
+                    "name": "GitHub",
+                    "href": "https://github.com/volatilespecial/2026_Choco"
+                },
+                {
+                    "name": "Démo",
+                    "href": "https://www.youtube.com/watch?v=0I5QbmD1NgA"
+                }
+            ],
+            "images": [
+                {
+                    "src": "../assets/projets/choco/thumbnail.jpg",
+                    "alt": "Stars showing a dog"
+                },
+                {
+                    "src": "../assets/projets/choco/img1.jpg",
+                    "alt": "Stars showing a dog, Choco"
+                },
+                {
+                    "src": "../assets/projets/choco/img2.jpg",
+                    "alt": "Two spheres moving around leaving trails behind"
+                },
+                {
+                    "src": "../assets/projets/choco/img3.jpg",
+                    "alt": "Two spheres moving around leaving trails behind"
+                },
+                {
+                    "src": "../assets/projets/choco/img4.jpg",
+                    "alt": "Two spheres moving around leaving trails behind"
+                }
+            ]
+        },
+        {
+            "project_title": "Headlight LED Controller (Angel Eyes)",
+            "project_short_desc": "A controller made with EasyEDA and Arduino - <i>in progress</i>",
+            "project_card_title": "Headlight LED Controller (Angel Eyes)",
+            "project_desc": "A fully custom controller made with EasyEDA and an Arduino. Enables integrating LEDs (Angel Eyes) into car headlights. (project in progress)",
+            "links": [
+                {
+                    "name": "GitHub",
+                    "href": "#"
+                }
+            ],
+            "images": [
+                {
+                    "src": "../assets/projets/angeleyes/thumbnail.jpg",
+                    "alt": "Circuit board"
+                },
+                {
+                    "src": "../assets/projets/angeleyes/img1.jpg",
+                    "alt": "Schematic of a circuit board"
+                },
+                {
+                    "src": "../assets/projets/angeleyes/img2.jpg",
+                    "alt": "Schematic of a circuit board"
+                },
+                {
+                    "src": "../assets/projets/angeleyes/img3.jpg",
+                    "alt": "Circuit board in 3D view"
+                }
+            ]
+        },
+        {
+            "project_title": "Roguelike generator",
+            "project_short_desc": "Roguelike/roguelite level generator in Unity - <i>2026</i>",
+            "project_card_title": "Roguelike generator",
+            "project_desc": "Random level generator with different biomes and props.",
+            "links": [
+                {
+                    "name": "GitHub",
+                    "href": "https://github.com/volatilespecial/31-roguelike1"
+                }
+            ],
+            "images": [
+                {
+                    "src": "../assets/projets/roguelike/thumbnail.png",
+                    "alt": "Terrain in Unity"
+                },
+                {
+                    "src": "../assets/projets/roguelike/img1.png",
+                    "alt": "Terrain in Unity"
+                },
+                {
+                    "src": "../assets/projets/roguelike/img2.png",
+                    "alt": "Terrain in Unity"
+                },
+                {
+                    "src": "../assets/projets/roguelike/img3.png",
+                    "alt": "Terrain in Unity"
+                },
+                {
+                    "src": "../assets/projets/roguelike/img4.png",
+                    "alt": "Tilemap"
+                }
+            ]
+        },
+        {
+            "project_title": "Breakthrough",
+            "project_short_desc": "Implementation of AI algorithms to win a game of Breakthrough - <i>2026</i>",
+            "project_card_title": "Breakthrough",
+            "project_desc": "Implementation of several AI algorithms to play and maximize chances of winning a game of Breakthrough. Minimax, AlphaBeta, and UBFM.",
+            "links": [
+                {
+                    "name": "GitHub",
+                    "href": "https://github.com/volatilespecial/Breakthrough"
+                }
+            ],
+            "images": [
+                {
+                    "src": "../assets/projets/breakthrough/thumbnail.png",
+                    "alt": "Breakthrough game"
+                },
+                {
+                    "src": "../assets/projets/breakthrough/img1.png",
+                    "alt": "Lines of code"
+                },
+                {
+                    "src": "../assets/projets/breakthrough/img2.png",
+                    "alt": "Breakthrough game"
+                }
+            ]
+        },
+        {
+            "project_title": "Auction Secured",
+            "project_short_desc": "Auction website with FastAPI - <i>2025</i>",
+            "project_card_title": "Auction Secured",
+            "project_desc": "A FastAPI web application for buying and selling through auctions. Data encrypted with RSA, with public/private key exchange with the server.",
+            "links": [
+                {
+                    "name": "GitHub",
+                    "href": "https://github.com/volatilespecial/secured-auction"
+                }
+            ],
+            "images": [
+                {
+                    "src": "../assets/projets/secured_auction/thumbnail.jpg",
+                    "alt": "Auction website"
+                },
+                {
+                    "src": "../assets/projets/secured_auction/img1.jpg",
+                    "alt": "Login page with auction secured logo"
+                },
+                {
+                    "src": "../assets/projets/secured_auction/img2.jpg",
+                    "alt": "Create an auction"
+                },
+                {
+                    "src": "../assets/projets/secured_auction/img3.jpg",
+                    "alt": "Auction website"
+                },
+                {
+                    "src": "../assets/projets/secured_auction/img4.jpg",
+                    "alt": "Add money to account"
+                }
+            ]
+        },
+        {
+            "project_title": "Obsidian Bank",
+            "project_short_desc": "Banking website in Python - <i>2025</i>",
+            "project_card_title": "Obsidian Bank",
+            "project_desc": "A Python web application replicating a banking website with account access and management for admins and customers. Session handling with cookie expiration and data encryption in a SQL database.",
+            "links": [
+                {
+                    "name": "GitHub",
+                    "href": "https://github.com/volatilespecial/2025_Obsidian-Bank"
+                }
+            ],
+            "images": [
+                {
+                    "src": "../assets/projets/obsidian_bank/thumbnail.jpg",
+                    "alt": "Login of a banking website"
+                },
+                {
+                    "src": "../assets/projets/obsidian_bank/img1.jpg",
+                    "alt": "Terminal showing a program"
+                },
+                {
+                    "src": "../assets/projets/obsidian_bank/img2.jpg",
+                    "alt": "Banking website with login and signup options"
+                },
+                {
+                    "src": "../assets/projets/obsidian_bank/img3.jpg",
+                    "alt": "Banking website showing an account"
+                },
+                {
+                    "src": "../assets/projets/obsidian_bank/img4.jpg",
+                    "alt": "Banking website showing many options"
+                }
+            ]
+        },
+        {
+            "project_title": "Ecosystem Simulator",
+            "project_short_desc": "An ecosystem simulator - <i>2025</i>",
+            "project_card_title": "Ecosystem Simulator",
+            "project_desc": "A simple ecosystem simulator in C++ on a resizable grid with wolves and sheep.",
+            "links": [
+                {
+                    "name": "GitHub",
+                    "href": "https://github.com/volatilespecial/2025_Ecosystem-Simulator"
+                }
+            ],
+            "images": [
+                {
+                    "src": "../assets/projets/ecosysteme/thumbnail.jpg",
+                    "alt": "Terminal showing an ecosystem simulator"
+                },
+                {
+                    "src": "../assets/projets/ecosysteme/img1.jpg",
+                    "alt": "Terminal showing a program"
+                },
+                {
+                    "src": "../assets/projets/ecosysteme/img2.jpg",
+                    "alt": "Terminal showing a program"
+                },
+                {
+                    "src": "../assets/projets/ecosysteme/img3.jpg",
+                    "alt": "Terminal showing a program"
+                }
+            ]
+        },
+        {
+            "project_title": "Bomb Party",
+            "project_short_desc": "Multiplayer Bomb Party game - <i>2025</i>",
+            "project_card_title": "Bomb Party",
+            "project_desc": "Bomb Party game where players find words within a time limit. Server and client in Java, playable with non-Java servers and clients.",
+            "links": [
+                {
+                    "name": "GitHub",
+                    "href": "https://github.com/volatilespecial/2025_Bomb-Party"
+                }
+            ],
+            "images": [
+                {
+                    "src": "../assets/projets/bomb_party/thumbnail.jpg",
+                    "alt": "Server/client protocol of a multiplayer game"
+                },
+                {
+                    "src": "../assets/projets/bomb_party/img1.jpg",
+                    "alt": "Server/client protocol"
+                },
+                {
+                    "src": "../assets/projets/bomb_party/img2.jpg",
+                    "alt": "Lines of code"
+                },
+                {
+                    "src": "../assets/projets/bomb_party/img3.jpg",
+                    "alt": "Lines of code"
+                }
+            ]
+        },
+        {
+            "project_title": "A Lifetime of Tunnels",
+            "project_short_desc": "3D animation about the cycle of life - <i>2025</i>",
+            "project_card_title": "A Lifetime of Tunnels",
+            "project_desc": "A 3D animation in OpenGL using the GL4D library depicting the cycle of life. Demo presented at the API8 programming competition at Paris 8 University, France.",
+            "links": [
+                {
+                    "name": "GitHub",
+                    "href": "https://github.com/volatilespecial/2025_A-Lifetime-Of-Tunnels"
+                }
+            ],
+            "images": [
+                {
+                    "src": "../assets/projets/a_lifetime_of_tunnels/thumbnail.jpg",
+                    "alt": "A tunnel twisting on itself"
+                },
+                {
+                    "src": "../assets/projets/a_lifetime_of_tunnels/img1.jpg",
+                    "alt": "A twisted tunnel"
+                },
+                {
+                    "src": "../assets/projets/a_lifetime_of_tunnels/img2.jpg",
+                    "alt": "A white ground with chairs and a writing board"
+                },
+                {
+                    "src": "../assets/projets/a_lifetime_of_tunnels/img3.jpg",
+                    "alt": "Lines of code"
+                },
+                {
+                    "src": "../assets/projets/a_lifetime_of_tunnels/img4.jpg",
+                    "alt": "Lines of code"
+                }
+            ]
+        },
+        {
+            "project_title": "SUTOM",
+            "project_short_desc": "The SUTOM game in Python - <i>2024</i>",
+            "project_card_title": "SUTOM",
+            "project_desc": "SUTOM game made in Python, completed with another group.",
+            "links": [
+                {
+                    "name": "GitHub",
+                    "href": "https://github.com/volatilespecial/2024_Sutom"
+                }
+            ],
+            "images": [
+                {
+                    "src": "../assets/projets/sutom/thumbnail.jpg",
+                    "alt": "Diagram of a python game"
+                },
+                {
+                    "src": "../assets/projets/sutom/img1.jpg",
+                    "alt": "Diagram explaining a program"
+                },
+                {
+                    "src": "../assets/projets/sutom/img2.jpg",
+                    "alt": "Program usage example"
+                },
+                {
+                    "src": "../assets/projets/sutom/img3.jpg",
+                    "alt": "Program usage example"
+                }
+            ]
+        },
+        {
+            "project_title": "Learning Models",
+            "project_short_desc": "Implementation and testing of machine learning models - <i>2024</i>",
+            "project_card_title": "Learning Models",
+            "project_desc": "Implementation of various machine learning models and tests using a dataset from the <i>UC Irvine Machine Learning Repository</i>, the NHANES (National Health and Nutrition Examination Survey).",
+            "links": [
+                {
+                    "name": "GitHub",
+                    "href": "https://github.com/volatilespecial/2024_Learning-Models-Tests"
+                }
+            ],
+            "images": [
+                {
+                    "src": "../assets/projets/modele_apprentissage/thumbnail.jpg",
+                    "alt": "Results of a learning model"
+                },
+                {
+                    "src": "../assets/projets/modele_apprentissage/img1.jpg",
+                    "alt": "Results of a learning model"
+                },
+                {
+                    "src": "../assets/projets/modele_apprentissage/img2.jpg",
+                    "alt": "Lines of code"
+                },
+                {
+                    "src": "../assets/projets/modele_apprentissage/img3.jpg",
+                    "alt": "Lines of code"
+                }
+            ]
+        },
+        {
+            "project_title": "Huffman Compressor",
+            "project_short_desc": "Compress text files using the Huffman algorithm - <i>2024</i>",
+            "project_card_title": "Huffman Compressor",
+            "project_desc": "Huffman algorithm implemented in C to compress and decompress text files. Huffman tree construction.",
+            "links": [
+                {
+                    "name": "GitHub",
+                    "href": "https://github.com/volatilespecial/2024_Huffman-Compressor"
+                }
+            ],
+            "images": [
+                {
+                    "src": "../assets/projets/huffman/thumbnail.jpg",
+                    "alt": "Terminal showing a compressing program"
+                },
+                {
+                    "src": "../assets/projets/huffman/img1.jpg",
+                    "alt": "Terminal showing a program"
+                },
+                {
+                    "src": "../assets/projets/huffman/img2.jpg",
+                    "alt": "Compressed file"
+                },
+                {
+                    "src": "../assets/projets/huffman/img3.jpg",
+                    "alt": "Program explanation" 
+                }
+            ]
+        },
+        {
+            "project_title": "Hotel Management",
+            "project_short_desc": "Manage hotel room bookings - <i>2024</i>",
+            "project_card_title": "Hotel Management",
+            "project_desc": "Build a hotel with different room types, then manage bookings. Complex data structures. Program in C.",
+            "links": [
+                {
+                    "name": "GitHub",
+                    "href": "https://github.com/volatilespecial/2024_Hotel-Management"
+                }
+            ],
+            "images": [
+                {
+                    "src": "../assets/projets/gestion_hotel/thumbnail.jpg",
+                    "alt": "Program usage example"
+                },
+                {
+                    "src": "../assets/projets/gestion_hotel/img1.jpg",
+                    "alt": "Program usage example"
+                },
+                {
+                    "src": "../assets/projets/gestion_hotel/img2.jpg",
+                    "alt": "Program usage example"
+                },
+                {
+                    "src": "../assets/projets/gestion_hotel/img3.jpg",
+                    "alt": "Lines of code" 
+                }
+            ]
+        },
+        {
+            "project_title": "Grade Calculator",
+            "project_short_desc": "Calculate grades using a file or user input - <i>2024</i>",
+            "project_card_title": "Grade Calculator",
+            "project_desc": "Python program for calculating grades either from a file or from user input.",
+            "links": [
+                {
+                    "name": "GitHub",
+                    "href": "https://github.com/volatilespecial/2024_Grades-Calculate"
+                }
+            ],
+            "images": [
+                {
+                    "src": "../assets/projets/notes_calcul/thumbnail.jpg",
+                    "alt": "Terminal showing a grade calculator program"
+                },
+                {
+                    "src": "../assets/projets/notes_calcul/img1.jpg",
+                    "alt": "Terminal showing a program"
+                },
+                {
+                    "src": "../assets/projets/notes_calcul/img2.jpg",
+                    "alt": "Lines of code"
+                },
+                {
+                    "src": "../assets/projets/notes_calcul/img3.jpg",
+                    "alt": "Program explanation"
+                }
+            ]
+        }
+    ]
+}
