@@ -21,3 +21,4 @@ Not only that, it also demonstrates my ability to use GitHub properly, with bran
 * **JSON-driven project cards & infinite scroll:** Dynamically generates project cards and modals from `projects.json` in batches as you scroll.
 * **Persistent dark mode:** Remembers your theme preference in `localStorage` to avoid theme flashes across pages.
 * **Performance optimizations:** Uses lazy loading for project gallery images and caches fetched project data.
+* **Language switch:** Switches language (English and French) based on the navigator's language, and can easily be changed by the user.
